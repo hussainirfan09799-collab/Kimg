@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">GMB AI</string>
+    <string name="system_ready">SYSTEM READY</string>
+    <string name="guest_mode">Guest mode</string>
+    <string name="welcome_chat_greeting">Namaste! Main GMB hoon. Hindi, Hinglish ya English mein kuch bhi poochho.</string>
+    <string name="action_home_back">Home</string>
+    <string name="action_send">Send</string>
+    <string name="action_mic">Voice input</string>
+    <string name="action_clear_chat">Clear chat</string>
+    <string name="error_sign_in_required">Sign in required to use AI.</string>
+</resources>

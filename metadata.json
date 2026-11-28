@@ -1,0 +1,11 @@
+{
+  "name": "GMB AI",
+  "description": "Voice-first personal AI assistant with cloud-synced chat, tasks, second-brain memory, live vision, SonexLabs TTS, and JARVIS control center.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
